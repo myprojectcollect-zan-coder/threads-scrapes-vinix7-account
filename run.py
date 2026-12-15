@@ -25,10 +25,10 @@ async def run():
     # output.joinpath("thread.json").write_text(json.dumps(thread, indent=2, ensure_ascii=False), encoding="utf-8")
     
     url_thread_post = "https://www.threads.com/@magang_vinix7/post/DTPF1gBEYTO"
-    url_thread_repost = "https://www.threads.com/@magang_vinix7/post/DTPF1gBEYTO"
+    url_thread_repost = "https://www.threads.com/@magang_vinix7"
     profile_thread_post = await threads.scrape_profile(url_thread_post)
     profile_thread_repost = await threads.scrape_profile(url_thread_repost)
-    output.joinpath("profile_post_1.json").write_text(json.dumps(profile_thread_post, indent=2, ensure_ascii=False), encoding="utf-8")
+    output.joinpath("profile_repost_1.json").write_text(json.dumps(profile_thread_repost, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 
